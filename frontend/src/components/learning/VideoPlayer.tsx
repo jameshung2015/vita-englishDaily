@@ -4,6 +4,12 @@ interface VideoPlayerProps {
   youtubeId: string;
 }
 
+/**
+ * VideoPlayer Component
+ * - YouTube视频嵌入
+ * - 响应式设计
+ * - 无状态组件
+ */
 export default function VideoPlayer({ youtubeId }: VideoPlayerProps) {
   return (
     <div className="w-full aspect-video rounded-lg overflow-hidden shadow-md">

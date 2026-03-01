@@ -1,28 +1,12 @@
-export type WordLevel = 'core' | 'collocation' | 'normal';
+/**
+ * Mock Data - Type Imports
+ * 从新的类型定义系统导入所有必需类型
+ */
 
-export interface WordData {
-  id: string;
-  text: string;
-  level: WordLevel;
-  phonetic?: string;
-  pos?: string; // Part of Speech
-  meaning?: string;
-}
+import type { VideoData, SentenceData, WordData, VocabularyData } from '@/types';
 
-export interface SentenceData {
-  id: string;
-  words: WordData[];
-  translation: string;
-  startTime: number; // in seconds
-  endTime: number;
-}
-
-export interface VideoData {
-  id: string;
-  youtubeId: string;
-  title: string;
-  sentences: SentenceData[];
-}
+// Re-export types for backward compatibility
+export type { VideoData, SentenceData, WordData, VocabularyData };
 
 export const mockVideoData: VideoData = {
   id: 'v1',
